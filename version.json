@@ -1,8 +1,34 @@
 {
-  "version": "2.9.2",
-  "force": false,
-  "android_url": "https://play.google.com/store/apps/details?id=com.rashed.teacher_system",
-  "ios_url": "https://apps.apple.com/app/id1234567890",
-  "direct_url": "https://yourwebsite.com/downloads/teacher_system_app.apk",
-  "release_notes": "✓ تحسين الأداء\n✓ إصلاح بعض الأخطاء\n✓ إضافة ميزة جديدة"
+  "v1": {
+    "version": "1.0.1",
+    "force": false,
+    "android_url": "https://github.com/username/repo/releases/download/v1.0.1/app-v1.apk",
+    "ios_url": "https://apps.apple.com/app/id123456",
+    "direct_url": "https://github.com/username/repo/releases/download/v1.0.1/app-v1.apk",
+    "release_notes": "- تحسين الأداء\n- إصلاح مشكلة الصفوف\n- إضافة ميزة جديدة"
+  },
+  "v2": {
+    "version": "2.0.1",
+    "force": false,
+    "android_url": "https://github.com/username/repo/releases/download/v2.0.1/app-v2.apk",
+    "ios_url": "https://apps.apple.com/app/id123457",
+    "direct_url": "https://github.com/username/repo/releases/download/v2.0.1/app-v2.apk",
+    "release_notes": "- تحسين الأداء\n- إصلاح مشكلة الصور\n- تحديث الواجهة"
+  },
+  "v3": {
+    "version": "3.0.1",
+    "force": true,
+    "android_url": "https://github.com/username/repo/releases/download/v3.0.1/app-v3.apk",
+    "ios_url": "https://apps.apple.com/app/id123458",
+    "direct_url": "https://github.com/username/repo/releases/download/v3.0.1/app-v3.apk",
+    "release_notes": "- تحديث إلزامي\n- تحسينات أمنية\n- دعم ميزات جديدة"
+  },
+  "production": {
+    "version": "2.0.0",
+    "force": false,
+    "android_url": "https://play.google.com/store/apps/details?id=com.rasha.educational",
+    "ios_url": "https://apps.apple.com/app/id123459",
+    "direct_url": "https://github.com/username/repo/releases/download/v2.0.0/app-prod.apk",
+    "release_notes": "- نظام Rasha Educational System\n- دعم متعدد المنصات"
+  }
 }
